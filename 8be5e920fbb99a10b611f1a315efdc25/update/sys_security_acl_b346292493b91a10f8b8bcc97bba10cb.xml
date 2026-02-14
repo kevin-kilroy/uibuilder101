@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Local</local_or_existing>
+        <name>now.uib-101.*</name>
+        <operation display_value="read">read</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>system</sys_created_by>
+        <sys_created_on>2024-11-07 21:12:40</sys_created_on>
+        <sys_id>b346292493b91a10f8b8bcc97bba10cb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>now.uib-101.*</sys_name>
+        <sys_package display_value="UI Builder 101" source="x_snc_uib_101">8be5e920fbb99a10b611f1a315efdc25</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="UI Builder 101">8be5e920fbb99a10b611f1a315efdc25</sys_scope>
+        <sys_update_name>sys_security_acl_b346292493b91a10f8b8bcc97bba10cb</sys_update_name>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2024-11-07 21:12:40</sys_updated_on>
+        <type display_value="ux_route">b9eb8a1b873303002941b53046cb1234</type>
+    </sys_security_acl>
+</record_update>

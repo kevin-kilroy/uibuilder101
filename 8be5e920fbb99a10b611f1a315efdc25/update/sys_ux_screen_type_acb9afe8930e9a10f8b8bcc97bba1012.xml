@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ux_screen_type">
+    <sys_ux_screen_type action="INSERT_OR_UPDATE">
+        <description/>
+        <name>Workspace Standard Record Page</name>
+        <sys_class_name>sys_ux_screen_type</sys_class_name>
+        <sys_created_by>chris</sys_created_by>
+        <sys_created_on>2024-11-20 17:02:24</sys_created_on>
+        <sys_id>acb9afe8930e9a10f8b8bcc97bba1012</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Workspace Standard Record Page</sys_name>
+        <sys_package display_value="UI Builder 101" source="x_snc_uib_101">8be5e920fbb99a10b611f1a315efdc25</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="UI Builder 101">8be5e920fbb99a10b611f1a315efdc25</sys_scope>
+        <sys_update_name>sys_ux_screen_type_acb9afe8930e9a10f8b8bcc97bba1012</sys_update_name>
+        <sys_updated_by>chris</sys_updated_by>
+        <sys_updated_on>2024-11-20 17:02:24</sys_updated_on>
+    </sys_ux_screen_type>
+    <sys_translated_text action="delete_multiple" query="documentkey=acb9afe8930e9a10f8b8bcc97bba1012"/>
+</record_update>
