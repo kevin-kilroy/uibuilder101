@@ -4,6 +4,7 @@
         <app_config display_value="UI Builder 101 Experience">f94621a0fbb99a10b611f1a315efdcef</app_config>
         <description/>
         <disable_auto_reflow>true</disable_auto_reflow>
+        <disable_interoperable>false</disable_interoperable>
         <event_mappings>[
     {
         "eventMappingId": "cmddqffsdvxaaffweeddbiigguhheejhshv",
